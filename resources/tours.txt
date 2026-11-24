@@ -1,0 +1,5 @@
+Circuito Lago Llanquihue;Naturaleza;45000;Cristian Sánchez;15432876-9
+Ruta Gastronómica Frutillar;Gastronómico;38000;Camila Venegas;17654321-0
+Ascenso Volcán Osorno;Aventura;65000;Matías Soto;16890123-4
+Sabores de Puerto Varas;Gastronómico;42000;Camila Venegas;17654321-0
+Navegación Saltos del Petrohué;Naturaleza;50000;Cristian Sánchez;15432876-9
