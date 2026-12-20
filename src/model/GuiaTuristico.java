@@ -1,18 +1,24 @@
 package model;
 
 // Subclase que representa a un guía turístico de Llanquihue Tour.
+// Hereda de Persona e implementa el contrato de Registrable.
 
-public class GuiaTuristico extends RecursoAgencia {
-
+public class GuiaTuristico extends Persona {
     private String especialidad;
     private int tarifaDiaria;
 
-    public GuiaTuristico() {
-        super();
+    // Constructor completo.
+
+    public GuiaTuristico(Rut rut, String nombre, String telefono, Direccion direccion, String especialidad, int tarifaDiaria) {
+        super(rut, nombre, telefono, direccion);
+        this.especialidad = especialidad;
+        this.tarifaDiaria = tarifaDiaria;
     }
 
-    public GuiaTuristico (String id, String nombre, String especialidad, int tarifaDiaria) {
-        super(id, nombre);
+    // Constructor sobrecargado con dirección por defecto.
+
+    public GuiaTuristico(Rut rut, String nombre, String telefono, String especialidad, int tarifaDiaria) {
+        super(rut, nombre, telefono);
         this.especialidad = especialidad;
         this.tarifaDiaria = tarifaDiaria;
     }
@@ -33,10 +39,13 @@ public class GuiaTuristico extends RecursoAgencia {
         this.tarifaDiaria = tarifaDiaria;
     }
 
-    @Override
-    public String mostrarResumen() {
-        return "[GUÍA TURÍSTICO] ID: " + getId()
-                + " | Nombre: " + getNombre()
+    @Override public String registrar() {
+        return "Guía turístico '" + getNombre()
+                + "' habilitado en especialidad: " + especialidad + ".";
+    }
+
+    @Override public String mostrarDatos() {
+        return "[GUÍA TURÍSTICO] " + super.toString()
                 + " | Especialidad: " + especialidad
                 + " | Tarifa diaria: $" + tarifaDiaria;
     }

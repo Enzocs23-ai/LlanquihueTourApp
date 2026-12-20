@@ -1,0 +1,5 @@
+CLIENTE;17557322-0;Pamela Rivas;+56981234567;Av. Vicente Perez Rosales 432;Llanquihue;pamela@mail.cl;Frecuente
+CLIENTE;18442110-5;Rodrigo Vera;+56977445566;Los Arrayanes 120;Puerto Varas;rodrigo@mail.cl;Nuevo
+GUIA;19985432-9;Cristian Sanchez;+56955627891;La Union 308;Frutillar;Kayak y Trekking;45000
+GUIA;16980498-K;Camila Venegas;+56977854890;San Martin 45;Puerto Varas;Rutas Gastronomicas;50000
+PROVEEDOR;76123456-8;Mateo Alvarado;+56987654321;Costanera 890;Llanquihue;Cerveceria del Lago;Gastronomia

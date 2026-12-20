@@ -1,24 +1,16 @@
 package model;
-// Subclase que representa un recorrido guiado de carácter cultural o patrimonial.
-// Hereda de ServicioTuristico e incorpora el lugar histórico principal a visitar.
+
+// Subclase que representa una excursión patrimonial o cultural.
 
 public class ExcursionCultural extends ServicioTuristico {
 
-    // Atributo específico
-    private  String lugarHistorico;
+    private String lugarHistorico;
 
-    // Constructor vacío
-    public ExcursionCultural() {
-        super();
-    }
-
-    // Constructor con parámetros que delega a la superclase con super(...)
-    public ExcursionCultural(String nombre, int duracionHoras, String lugarHistorico) {
-        super(nombre, duracionHoras);
+    public ExcursionCultural(String nombre, int duracionHoras, int precio, String lugarHistorico) {
+        super(nombre, duracionHoras, precio);
         this.lugarHistorico = lugarHistorico;
     }
 
-    // Getter y Setter
     public String getLugarHistorico() {
         return lugarHistorico;
     }
@@ -27,9 +19,9 @@ public class ExcursionCultural extends ServicioTuristico {
         this.lugarHistorico = lugarHistorico;
     }
 
-    @Override public void mostrarInformacion() {
-        System.out.println("[Excursión Cultural] " + getNombre()
-                + " | Duración: " + getDuracionHoras() + " hrs"
-                + " | Lugar histórico: " + lugarHistorico);
+    @Override
+    public String mostrarDatos() {
+        return "[EXCURSIÓN CULTURAL] " + super.toString()
+                + " | Lugar histórico: " + lugarHistorico;
     }
 }

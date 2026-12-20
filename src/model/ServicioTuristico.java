@@ -1,25 +1,20 @@
 package model;
 
-// Superclase que representa un servicio turístico genérico ofrecido por Llanquihue Tour.
-// Define los atributos y comportamientos comunes para todas las actividades turísticas.
+// Superclase abstracta que representa un servicio turístico ofrecido por Llanquihue Tour.
+// Implementa Registrable para integrarse en colecciones polimórficas.
 
-public class ServicioTuristico {
+public abstract class ServicioTuristico implements Registrable {
 
-    // Atributos encapsulados compartidos por toda la jerarquía private
-    String nombre;
+    private String nombre;
     private int duracionHoras;
+    private int precio;
 
-    // Constructor vacío
-    public ServicioTuristico() {
-    }
-
-    // Constructor con parámetros comunes
-    public ServicioTuristico(String nombre, int duracionHoras) {
+    public ServicioTuristico(String nombre, int duracionHoras, int precio) {
         this.nombre = nombre;
         this.duracionHoras = duracionHoras;
+        this.precio = precio;
     }
 
-    // Métodos Getters y Setters
     public String getNombre() {
         return nombre;
     }
@@ -36,15 +31,21 @@ public class ServicioTuristico {
         this.duracionHoras = duracionHoras;
     }
 
-    // Muestra la información base del servicio turístico.
-    // Este método será sobrescrito por las subclases para aplicar polimorfismo.
-    public void mostrarInformacion() {
-        System.out.println("Servicio: " + nombre + " | Duración: " + duracionHoras + " hrs");
+    public int getPrecio() {
+        return precio;
     }
 
-    // Representación textual de los atributos base
+    public void setPrecio(int precio) {
+        this.precio = precio;
+    }
+
+    @Override
+    public String registrar() {
+        return "Servicio '" + nombre + "' agregado al catálogo turístico.";
+    }
+
     @Override
     public String toString() {
-        return "Servicio: " + nombre + " | Duración: " + duracionHoras + " hrs";
+        return nombre + " (" + duracionHoras + " hrs | $" + precio + ")";
     }
 }

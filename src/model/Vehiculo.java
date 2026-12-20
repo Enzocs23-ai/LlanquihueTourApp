@@ -1,20 +1,36 @@
 package model;
 
-// Subclase que representa un vehículo de transporte turístico de la agencia.
+// Representa un vehículo de transporte turístico de Llanquihue Tour.
+// Implementa directamente la interfaz Registrable.
 
-public class Vehiculo extends RecursoAgencia {
+public class Vehiculo implements Registrable {
 
+    private String id;
+    private String modelo;
     private String patente;
     private int capacidadPasajeros;
 
-    public Vehiculo() {
-        super();
-    }
-
-    public Vehiculo(String id, String nombre, String patente, int capacidadPasajeros) {
-        super(id, nombre);
+    public Vehiculo(String id, String modelo, String patente, int capacidadPasajeros) {
+        this.id = id;
+        this.modelo = modelo;
         this.patente = patente;
         this.capacidadPasajeros = capacidadPasajeros;
+    }
+
+    public String getId() {
+        return id;
+    }
+
+    public void setId(String id) {
+        this.id = id;
+    }
+
+    public String getModelo() {
+        return modelo;
+    }
+
+    public void setModelo(String modelo) {
+        this.modelo = modelo;
     }
 
     public String getPatente() {
@@ -34,10 +50,15 @@ public class Vehiculo extends RecursoAgencia {
     }
 
     @Override
-    public String mostrarResumen() {
-        return "[VEHÍCULO] ID: " + getId()
-                + " | Modelo: " + getNombre()
-                + " | Patente: " + patente + " | Capacidad: "
-                + capacidadPasajeros + " pasajeros";
+    public String registrar() {
+        return "Vehículo " + modelo + " (Patente: " + patente + ") incorporado a la flota.";
+    }
+
+    @Override
+    public String mostrarDatos() {
+        return "[VEHÍCULO] ID: " + id
+                + " | Modelo: " + modelo
+                + " | Patente: " + patente
+                + " | Capacidad: " + capacidadPasajeros + " pasajeros";
     }
 }

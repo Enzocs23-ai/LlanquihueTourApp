@@ -1,0 +1,5 @@
+GASTRONOMICA;Sabores del Lago Llanquihue;4;35000;5
+LACUSTRE;Navegacion Bahia Puerto Varas;2;42000;Catamaran
+CULTURAL;Circuito Patrimonial Frutillar;5;28000;Teatro del Lago
+GASTRONOMICA;Cata de Cervezas y Cecinas;3;30000;4
+LACUSTRE;Travesia en Kayak Rio Maullin;3;48000;Kayak doble
